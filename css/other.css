@@ -1,0 +1,150 @@
+.dropdown-menu {
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  display: block; /* avoid flicker */
+  visibility: hidden;
+}
+
+.dropdown-menu.show {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.sort-arrows {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.8;
+  font-size: 0.7rem;
+  opacity: 0.4;
+}
+
+.sort-arrows .arrow.active {
+  color: #000000; /* blue highlight for active */
+  opacity: 1;
+  font-weight: bold;
+}
+/* Footer bar */
+.table-footer,
+.d-flex.flex-wrap.justify-content-between.align-items-center {
+  background: #f9fafb; /* light gray background */
+  border-top: 1px solid #e5e7eb;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+}
+
+/* "Showing X to Y" text */
+#table-info {
+  color: #6b7280; /* muted gray */
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Rows per page dropdown */
+#rows-per-page-footer {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.8rem;
+  padding: 0.25rem 1.5rem 0.25rem 0.5rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#rows-per-page-footer:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.3);
+}
+
+/* Pagination */
+.pagination {
+  margin: 0;
+  gap: 0.25rem; /* spacing between buttons */
+}
+
+.pagination .page-link {
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+  font-size: 0.8rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.pagination .page-link:hover {
+  background: #f3f4f6;
+  color: #111827;
+  border-color: #9ca3af;
+}
+
+/* Active */
+.pagination .page-item.active .page-link {
+  background: #2563eb; /* blue */
+  color: #fff;
+  border-color: #2563eb;
+  font-weight: 500;
+}
+
+/* Disabled */
+.pagination .page-item.disabled .page-link {
+  background: #f9fafb;
+  color: #9ca3af;
+  border-color: #e5e7eb;
+}
+/* Stat cards wrapper */
+#product-stats {
+  padding: 1rem;
+  background: #f9fafb; /* subtle gray to separate from table */
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Each stat card */
+#product-stats .card {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+#product-stats .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Title text */
+#product-stats h6 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7280; /* muted gray */
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Value text */
+#product-stats h4 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Colors for each box */
+#stat-total-products {
+  color: #2563eb; /* blue */
+}
+
+#stat-active-products {
+  color: #22c55e; /* green */
+}
+
+#stat-inactive-products {
+  color: #ef4444; /* red */
+}
+
+#stat-extra {
+  color: #6b7280; /* gray (placeholder) */
+}
+    
